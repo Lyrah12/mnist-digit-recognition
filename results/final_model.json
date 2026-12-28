@@ -1,0 +1,6 @@
+{
+  "name": "cnn_aug_dropout",
+  "selection_metric": "validation accuracy, validation loss on ties",
+  "validation_accuracy": 0.9918,
+  "best_epoch": 6
+}

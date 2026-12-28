@@ -1,0 +1,45 @@
+{
+  "config": {
+    "name": "tune_lr0.003_b64",
+    "lr": 0.003,
+    "batch": 64,
+    "epochs": 3,
+    "n_train": 20000,
+    "seed": 2026
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.27590915813446043,
+      "train_accuracy": 0.91285,
+      "val_loss": 0.0862410177230835,
+      "val_accuracy": 0.9751
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.07374043383300305,
+      "train_accuracy": 0.977,
+      "val_loss": 0.063867729139328,
+      "val_accuracy": 0.9794
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.050325718419253825,
+      "train_accuracy": 0.98375,
+      "val_loss": 0.05989548168182373,
+      "val_accuracy": 0.9826
+    }
+  ],
+  "best_epoch": 3,
+  "best_val_accuracy": 0.9826,
+  "parameter_count": 105866,
+  "elapsed_seconds": 9.726473100000476,
+  "selected_train": {
+    "loss": 0.05552800724029541,
+    "accuracy": 0.98272
+  },
+  "selected_validation": {
+    "loss": 0.05989548168182373,
+    "accuracy": 0.9826
+  }
+}

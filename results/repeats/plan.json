@@ -1,0 +1,88 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "configurations": [
+    {
+      "name": "bp_mse",
+      "loss": "mse",
+      "l2": 0.0,
+      "lr": 0.8,
+      "batch": 64,
+      "epochs": 20,
+      "seed": 2026
+    },
+    {
+      "name": "bp_ce",
+      "loss": "ce",
+      "l2": 0.0,
+      "lr": 0.8,
+      "batch": 64,
+      "epochs": 20,
+      "seed": 2026
+    },
+    {
+      "name": "bp_ce_l2",
+      "loss": "ce",
+      "l2": 5.0,
+      "lr": 0.8,
+      "batch": 64,
+      "epochs": 20,
+      "seed": 2026
+    },
+    {
+      "name": "cnn_relu_adam",
+      "lr": 0.001,
+      "batch": 128,
+      "epochs": 8,
+      "seed": 2026
+    },
+    {
+      "name": "cnn_sigmoid_adam",
+      "lr": 0.001,
+      "batch": 128,
+      "activation": "sigmoid",
+      "epochs": 8,
+      "seed": 2026
+    },
+    {
+      "name": "cnn_relu_sgd",
+      "lr": 0.05,
+      "batch": 128,
+      "optimizer": "sgd",
+      "epochs": 8,
+      "seed": 2026
+    },
+    {
+      "name": "cnn_tuned",
+      "lr": 0.003,
+      "batch": 64,
+      "epochs": 8,
+      "seed": 2026
+    },
+    {
+      "name": "cnn_augmentation",
+      "lr": 0.003,
+      "batch": 64,
+      "augment": true,
+      "epochs": 8,
+      "seed": 2026
+    },
+    {
+      "name": "cnn_aug_dropout",
+      "lr": 0.003,
+      "batch": 64,
+      "augment": true,
+      "dropout": 0.25,
+      "epochs": 8,
+      "seed": 2026
+    }
+  ],
+  "data_sha256": "08c3b55725c13d27ee9f14f47c34689eebd9c3d611c9aa144e0f91d85b297337",
+  "device": "cpu",
+  "threads": 4,
+  "selection": "highest validation accuracy, lower validation loss on ties",
+  "test_protocol": "evaluate fixed configurations after all repeat training"
+}

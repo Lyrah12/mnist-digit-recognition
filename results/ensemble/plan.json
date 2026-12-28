@@ -1,0 +1,85 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "groups": {
+    "dropout": [
+      "cnn_aug_dropout"
+    ],
+    "diverse": [
+      "cnn_augmentation",
+      "cnn_aug_dropout"
+    ]
+  },
+  "views": {
+    "original": [
+      [
+        0,
+        0
+      ]
+    ],
+    "cross": [
+      [
+        0,
+        0
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "square": [
+      [
+        -1,
+        -1
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "selection": "validation accuracy, then validation cross entropy"
+}

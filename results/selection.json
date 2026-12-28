@@ -1,0 +1,21 @@
+{
+  "metric": "max validation accuracy, min validation CE on ties",
+  "budget": "20000 fixed training images, 3 epochs, full 10000 validation images",
+  "candidates": [
+    "tune_lr0.0003_b64",
+    "tune_lr0.0003_b128",
+    "tune_lr0.001_b64",
+    "tune_lr0.001_b128",
+    "tune_lr0.003_b64",
+    "tune_lr0.003_b128"
+  ],
+  "best": {
+    "name": "tune_lr0.003_b64",
+    "lr": 0.003,
+    "batch": 64,
+    "epochs": 3,
+    "n_train": 20000,
+    "seed": 2026
+  },
+  "best_val_accuracy": 0.9826
+}

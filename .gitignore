@@ -1,0 +1,23 @@
+# 公开仓库只保留可运行源码、来源说明和真实实验材料。
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/LICENSE_REFERENCE.txt
+!/bootstrap.py
+!/bp_numpy.py
+!/cnn.py
+!/data.py
+!/download_mnist.py
+!/ensemble.py
+!/experiments.py
+!/report_runner.py
+!/robustness.py
+!/verify.py
+!/results/
+
+# 不上传数据、环境、报告、审阅备份、提交压缩包与运行缓存。
+**/__pycache__/
+*.py[cod]
+/results/environment.json
+/results/**/*.log

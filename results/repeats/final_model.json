@@ -1,0 +1,6 @@
+{
+  "name": "cnn_aug_dropout",
+  "validation_accuracy_mean": 0.9919333333333333,
+  "representative_seed": 2026,
+  "criterion": "mean validation accuracy over three seeds"
+}
